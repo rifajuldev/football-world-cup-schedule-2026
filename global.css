@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Deep wine-dark theme — single dark palette */
+    --background: 340 30% 7%;
+    --foreground: 0 0% 96%;
+    --card: 342 40% 13%;
+    --card-foreground: 0 0% 96%;
+    --popover: 342 38% 11%;
+    --popover-foreground: 0 0% 96%;
+    --primary: 343 72% 22%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 40 85% 55%;
+    --secondary-foreground: 340 30% 8%;
+    --muted: 342 25% 18%;
+    --muted-foreground: 340 10% 65%;
+    --accent: 185 65% 55%;
+    --accent-foreground: 340 30% 8%;
+    --destructive: 330 70% 50%;
+    --border: 342 30% 22%;
+    --input: 342 30% 20%;
+    --ring: 40 85% 55%;
+    --radius: 0.875rem;
+    --surface-elevated: 342 35% 17%;
+    --surface-overlay: 340 30% 5%;
+    --gold-muted: 40 60% 45%;
+    --chart-1: 40 85% 55%;
+    --chart-2: 185 65% 55%;
+    --chart-3: 330 70% 50%;
+    --chart-4: 343 72% 35%;
+    --chart-5: 280 50% 55%;
+  }
+}
